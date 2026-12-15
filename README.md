@@ -1,4 +1,4 @@
-# SLA-MorphFL
+# Energy Feasible Client Admission in Hierarchical Federated Learning
 
 Code for hierarchical federated learning with class coverage, target matching and admission under communication and modelled energy limits. Version `v10.0.0` adds a separate controlled test of client admission, assignment and waiting time. The previous release remains at `v9.0.0`.
 
